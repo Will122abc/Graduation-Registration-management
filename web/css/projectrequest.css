@@ -1,0 +1,198 @@
+/* ===== RESET & BASE ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ===== WRAPPER ===== */
+.project-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 60px;
+}
+
+.project-card {
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.09);
+    padding: 40px 50px 50px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* ===== TITLE ===== */
+.project-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #e53935;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #222;
+    margin: 30px 0 14px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ===== FORM GROUP ===== */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 13.5px;
+    color: #222;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group textarea,
+.form-group select {
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    padding: 9px 12px;
+    font-size: 14px;
+    color: #333;
+    background-color: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    width: 100%;
+    font-family: inherit;
+}
+
+.form-group input[type="text"]:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #e53935;
+    box-shadow: 0 0 0 2px rgba(229, 57, 53, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-group select {
+    appearance: auto;
+    cursor: pointer;
+}
+
+/* ===== 2-COLUMN ROW ===== */
+.row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+/* ===== MEMBER TABLE (inside forEach) ===== */
+.row-2 .form-group input[type="text"] {
+    background-color: #fafafa;
+}
+
+/* ===== REJECT BOX ===== */
+.reject-box {
+    border-color: #dc3545 !important;
+    background-color: #fff8f8;
+}
+
+.reject-box:focus {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.13) !important;
+}
+
+#rejectNoteGroup label {
+    color: #dc3545 !important;
+    font-weight: 600;
+}
+
+#rejectNoteGroup label span {
+    color: #dc3545;
+}
+
+/* ===== ACTIONS ===== */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 36px;
+}
+
+.btn-submit {
+    background-color: #c0392b;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #a93226;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #555;
+    color: #fff;
+    border-radius: 4px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.text-end {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+/* ===== STATUS SELECT ===== */
+#statusSelect option[value="1"] { color: #198754; }
+#statusSelect option[value="2"] { color: #dc3545; }
+#statusSelect option[value="0"] { color: #f0ad4e; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .project-card {
+        padding: 24px 18px 36px;
+    }
+
+    .row-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

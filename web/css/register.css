@@ -1,0 +1,37 @@
+/* ===== REGISTER PAGE CSS ===== */
+
+body {
+    background: #ffffff;
+}
+
+/* Ảnh bên trái */
+.register-img {
+    max-width: 420px;
+}
+
+/* Card form */
+.register-card {
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+    border: none;
+}
+
+/* Input */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Button */
+.btn-info {
+    border-radius: 8px;
+}
+
+/* Responsive nhỏ */
+@media (max-width: 768px) {
+    .register-img {
+        max-width: 280px;
+        margin-bottom: 30px;
+    }
+}

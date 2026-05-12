@@ -1,0 +1,83 @@
+/* ===== MOBILE CSS (<=768px) ===== */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Container */
+    .container {
+        padding: 10px;
+    }
+
+    /* Navbar */
+    .navbar-brand img {
+        height: 40px;
+    }
+
+    .navbar-nav {
+        text-align: left;
+    }
+
+    /* Fix button nhóm */
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Form */
+    input, select, textarea {
+        font-size: 14px;
+    }
+
+    /* Table scroll */
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    /* Image */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Card */
+    .card-body {
+        padding: 15px !important;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+    }
+
+    footer .row {
+        flex-direction: column;
+    }
+
+    /* Text */
+    h1 { font-size: 20px; }
+    h2 { font-size: 18px; }
+    h3 { font-size: 16px; }
+}
+@media (max-width: 768px) {
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 6px !important;
+    }
+
+    .btn-sm {
+        font-size: 12px;
+        padding: 4px 6px;
+    }
+
+    .badge {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,54 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Feb 2, 2026, 9:58:59 PM
+    Author     : ADMIN
+*/
+/* ===== LOGIN PAGE ===== */
+
+body {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Ảnh bên trái */
+.login-img {
+    max-width: 350px;
+}
+
+/* Card form */
+.login-card {
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    border: none;
+}
+
+/* Input */
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Button */
+.btn-info {
+    border-radius: 8px;
+}
+
+/* Link */
+.login-link {
+    color: #00a8b5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-img {
+        max-width: 260px;
+        margin-bottom: 25px;
+    }
+}
+

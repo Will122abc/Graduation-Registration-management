@@ -1,0 +1,84 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Feb 26, 2026, 1:55:48 PM
+    Author     : ADMIN
+*/
+body {
+    background-color: #f4f7f6; /* Màu nền xám nhạt dịu mắt */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tùy chỉnh thẻ Card chứa Form */
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    background-color: #ffffff;
+}
+
+/* Tiêu đề chính và tiêu đề các nhóm thông tin */
+.fw-bold {
+    color: #333;
+}
+
+h6.fw-bold {
+    border-bottom: 2px solid #f8f9fa;
+    padding-bottom: 10px;
+    margin-top: 25px;
+    color: #555;
+}
+
+/* Tùy chỉnh các ô nhập liệu (Input) và ô chọn (Select) */
+.form-label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    border: 1px solid #dee2e6;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hiệu ứng khi nhấn vào ô nhập liệu */
+.form-control:focus, .form-select:focus {
+    border-color: #f05123; /* Màu cam FPT */
+    box-shadow: 0 0 0 0.25rem rgba(240, 81, 35, 0.1);
+    outline: none;
+}
+
+/* Trạng thái Readonly (chỉ đọc) cho các ô không cho sửa */
+.form-control[readonly] {
+    background-color: #f8f9fa;
+    color: #888;
+    cursor: not-allowed;
+}
+
+/* Tùy chỉnh riêng cho ô chọn Quyền hạn để làm nổi bật */
+.border-danger {
+    border-color: #dc3545 !important;
+}
+
+/* Nút bấm Cập nhật màu cam đỏ FPT */
+.btn-danger {
+    background-color: #f05123;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 2rem;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-danger:hover {
+    background-color: #d43f16;
+}
+
+/* Thông báo lỗi mật khẩu */
+.text-center {
+    font-size: 0.9rem;
+    font-style: italic;
+}

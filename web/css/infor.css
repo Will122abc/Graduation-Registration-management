@@ -1,0 +1,91 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Feb 4, 2026, 7:34:55 PM
+    Author     : admin
+*/
+
+
+body {
+    background: #f5f7fb;
+}
+
+/* ===== Page title ===== */
+.page-title {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.page-icon {
+    color: #ff4d30;
+}
+
+/* ===== Main card ===== */
+.card-custom {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* ===== Section title ===== */
+.section-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 35px 0 20px;
+    color: #222;
+}
+
+/* ===== Labels ===== */
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ===== Inputs ===== */
+.form-control {
+    border-radius: 10px;
+    padding: 12px 14px;
+    border: 1px solid #e3e6ef;
+    transition: 0.2s;
+}
+
+.form-control:focus {
+    border-color: #ff4d30;
+    box-shadow: 0 0 0 0.15rem rgba(255, 77, 48, 0.15);
+}
+
+/* ===== Readonly input ===== */
+.form-control[readonly] {
+    background: #f8f9fc;
+}
+
+/* ===== Update button ===== */
+.btn-update {
+    background: linear-gradient(135deg, #ff5a3c, #ff3d1f);
+    border: none;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn-update:hover {
+    opacity: 0.9;
+}
+
+/* ===== Small text ===== */
+.text-muted {
+    font-size: 13px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .card-custom {
+        padding: 25px;
+    }
+}
+

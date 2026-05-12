@@ -1,0 +1,58 @@
+body {
+    background-color: #f4f6f9;
+}
+
+/* NAVBAR */
+.navbar-custom {
+    background: #fff;
+    border-bottom: 1px solid #eaeaea;
+    padding: 10px 0;
+}
+
+.navbar-custom img {
+    height: 42px;
+}
+
+.system-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* USER BUTTON */
+.btn-user-admin {
+    border: 1px solid #dee2e6;
+    background: #fff;
+    padding: 6px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* CARD */
+.main-card {
+    border-radius: 18px;
+}
+
+/* SECTION TITLE */
+.section-title {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* FORM SECTION LABEL */
+.form-section {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: #6c757d;
+}
+
+/* FORM LABEL */
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+}
